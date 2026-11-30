@@ -1,4 +1,4 @@
-# Learning Roadmap: Rushant Kumar
+# Learning Roadmap: MAYANK JHA
 
 **Program:** B.Tech in Artificial Intelligence & Machine Learning
 **Goal:** Become a job-ready AI/ML developer with a strong GitHub portfolio and a first internship.
